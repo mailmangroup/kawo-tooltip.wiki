@@ -8,3 +8,4 @@ Steps required to create a new release of `kawo-tooltip`:
 6. Create new version tag `git tag -a v1.0.x -m 'Reason for new version'`
 7. Push tag to GitHub `git push origin v1.0.x`
 8. Visit project to check successful: https://github.com/mailmangroup/kawo-tooltip/releases
+9. Update jsfiddle to use latest dist version: http://jsfiddle.net/alexduncan/ce296hyo/
